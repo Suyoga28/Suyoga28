@@ -22,7 +22,7 @@
 
 <!-- Typing Intro -->
 <p>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F76D57&width=600&lines=Final+Year+Engineering+Student;Building+with+Python+%7C+Power+BI+%7C+ML;Turning+Ideas+into+Impactful+Projects!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F76D57&width=600&lines=M.Tech+Student+%40COEP_Tech_University;Building+with+Python+%7C+Power+BI+%7C+AI+%7C+ML;Turning+Ideas+into+Impactful+Projects!" alt="Typing SVG" />
 </p>
 
 <p align="center">
