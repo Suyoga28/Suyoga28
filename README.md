@@ -1,168 +1,155 @@
-<!-- Profile Header -->
+this is my current repo - <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=Suyoga%20Gaikwad&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=M.Tech%20Student%20%7C%20Data%20%26%20AI%20Engineer&descSize=18&descAlignY=58&color=0:0F2027,50:203A43,100:2C5364" alt="Suyoga Gaikwad - M.Tech Student and Data & AI Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fc466b,50:3f5efb,100:00c9ff&height=150&section=header&text=Hi%20👋,%20I'm%20Suyoga%20Gaikwad&fontColor=ffffff&fontSize=42&fontAlignY=46&descAlign=50&descSize=22&descAlignY=40" />
+</p>
+<!-- Visitor Badge -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=suyogagaikwad&color=brightgreen" alt="Profile Views" />
+</p>
+
+<h3 align="center"> What Drives Me :</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/%20Data%20Analysis-Exploration-4CAF50?style=for-the-badge&logo=pandas&logoColor=white&color=4CAF50&labelColor=2E7D32"/> &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/%20Artificial%20Intelligence-Building_Intelligence-2196F3?style=for-the-badge&logo=tensorflow&logoColor=white&color=2196F3&labelColor=1565C0"/> &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/⚙️%20Automation-Efficiency_First-FF9800?style=for-the-badge&logo=automation&logoColor=white&color=FF9800&labelColor=E65100"/> &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/%20Machine%20Learning-Predictive_Models-9C27B0?style=for-the-badge&logo=scikitlearn&logoColor=white&color=9C27B0&labelColor=6A1B9A"/>
+</p>
+
+
+---
+
+<br/>
+
+<!-- Typing Intro -->
+<p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F76D57&width=600&lines=M.Tech+Student+%40COEP_Tech_University;Building+with+Python+%7C+Power+BI+%7C+AI+%7C+ML;Turning+Ideas+into+Impactful+Projects!" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Suyoga28">
-    <img src="https://komarev.com/ghpvc/?username=Suyoga28&style=for-the-badge&label=PROFILE%20VIEWS&color=3A506B&labelColor=1C2833" alt="Profile views" />
-  </a>
-  &nbsp;
+  <sub><h2>💬 Let's build something amazing together! 💬<h2></sub>
+</p>  
+
+<p align="center">
   <a href="https://www.linkedin.com/in/suyogagaikwad">
-    <img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/🔗_LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  &nbsp;
+  <a href="mailto:suyogagaikwad@email.com">
+    <img src="https://img.shields.io/badge/_Email-Hire_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
   <a href="https://medium.com/@suyogasgaikwad">
-    <img src="https://img.shields.io/badge/Medium-Articles-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+    <img src="https://img.shields.io/badge/_Medium-Read-000000?style=for-the-badge&logo=medium&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/suyoga_gaikwad/">
+    <img src="https://img.shields.io/badge/_LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="https://www.instagram.com/suyoga_28/">
+    <img src="https://img.shields.io/badge/_Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Suyoga28">
+    <img src="https://img.shields.io/badge/_GitHub-Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
-## About
+<br>
+<h2 align="left">
+  <img src="https://img.icons8.com/ios-filled/25/ffffff/settings.png"/> Skills & Technologies
+</h2>
 
-I am an M.Tech student at **COEP Technological University**, focused on building practical solutions across **data analysis, machine learning, artificial intelligence, and automation**.
+### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,html,css" />
+</p>
 
-My approach combines structured problem-solving with clear, measurable outcomes. I enjoy transforming raw information into useful insights and developing applications that simplify real-world tasks.
+### Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+</p>
 
-- Data-driven exploration and visualization
-- Predictive modeling and applied machine learning
-- Automation of repetitive workflows
-- Building accessible AI-powered tools
+### Tools & Platforms
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=github,vscode,postman" />
+  <img src="https://img.shields.io/badge/Jupyter%20Notebook-FA0F00?logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/ngrok-1F1F1F?style=flat&logo=ngrok&logoColor=white" />
+</p>
+
+### Libraries, Frameworks & Models
+<p align="left">
+  <!-- Core scientific stack -->
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=flat&logo=python&logoColor=white" />
+
+  <!-- Web frameworks -->
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
+
+  <!-- ML / NLP models -->
+  <img src="https://img.shields.io/badge/Sentence%20Transformer-00599C?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/BERT-2196F3?style=flat&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-0A9396?style=flat&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-6A1B9A?style=flat&logo=ai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Naive%20Bayes-FF9800?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Logistic%20Regression-4CAF50?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Decision%20Tree-9C27B0?style=flat&logo=python&logoColor=white" />
+
+  <!-- Utilities -->
+  <img src="https://img.shields.io/badge/Beautiful%20Soup-4CAF50?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Telegram%20Bot-0088CC?style=flat&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white" />
+</p>
+
 
 ---
 
-## Current Focus
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=4B8BBE&center=true&vCenter=true&width=720&lines=Exploring+Data+Science+and+Analytics;Developing+Applied+Machine+Learning+Solutions;Designing+Intelligent+and+Practical+Automations" alt="Current focus" />
-</p>
-
-| Focus Area | Direction |
-|:---|:---|
-| **Data & Analytics** | Business intelligence, exploratory analysis, and decision-ready dashboards |
-| **Artificial Intelligence** | NLP, retrieval-augmented generation, and applied AI systems |
-| **Software Development** | Python applications, APIs, and workflow automation |
-| **Continuous Learning** | Improving engineering depth and practical model implementation |
-
----
-
-## Technical Expertise
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript,html,css&theme=light" alt="Programming languages" />
-</p>
-
-### Data, Databases & BI
-
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=1F1F1F" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=light" alt="Databases" />
-</p>
-
-### Frameworks & Platforms
-
-<p>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/RAG-6A1B9A?style=flat-square&logo=ai&logoColor=white" alt="RAG" />
-  <img src="https://img.shields.io/badge/BERT-1A73E8?style=flat-square&logo=google&logoColor=white" alt="BERT" />
-  <img src="https://img.shields.io/badge/Sentence_Transformers-2F6FBB?style=flat-square&logo=python&logoColor=white" alt="Sentence Transformers" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://skillicons.dev/icons?i=github,vscode,postman&theme=light" alt="Developer tools" />
-</p>
-
----
-
-## Selected Projects
+</br>
+<p><h3>@Top Projects</h3></p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>CV Generating Bot</h3>
-      <p><strong>Python · Telegram Bot API · fPDF</strong></p>
-      <p>
-        A conversational application that collects candidate information through guided chat prompts and generates a clean, structured PDF resume.
-      </p>
+      <h3>📄 CV Generating Bot</h3>
+      <p><em>Telegram Bot | Python | python-telegram-bot | fPDF</em>| <em>Feb 2025</em></p>
+      <p>Interactive Telegram bot that generates professional CVs via chat-based data collection. Produces clean, formatted PDF resumes instantly — edit anytime and regenerate.</p>
       <ul>
-        <li>Guided, chat-based data collection</li>
-        <li>PDF generation in under three seconds</li>
-        <li>Editing and regeneration without account creation</li>
+        <li>✅ <strong>95% form completion rate</strong> through guided chat prompts</li>
+        <li>⚡ <strong>Instant PDF generation</strong> (&lt; 3 seconds)</li>
+        <li>🔄 <strong>Edit & regenerate</strong> — no account required</li>
+        <li>🛠️ Built with <code>python-telegram-bot</code> & <code>fPDF</code></li>
       </ul>
-      <p><em>February 2025</em></p>
+      <p><strong>Future scope:</strong> Multiple templates, DOCX export, session saving</p>
     </td>
     <td width="50%" valign="top">
-      <h3>YouTube Channel Analysis</h3>
-      <p><strong>Power BI · Data Analysis · YouTube Analytics</strong></p>
-      <p>
-        A performance analysis of the <code>Pratiksha_BTech</code> channel, examining audience behavior, growth patterns, and content effectiveness.
-      </p>
+      <h3>📊 YouTube Channel Analysis – Pratiksha_BTech</h3>
+      <p><em>Data Analysis | Power BI | YouTube Analytics</em> | <em>Jul 2025</em></p>
+      <p>Conducted in-depth analysis of the YouTube channel <code>Pratiksha_BTech</code> to uncover growth trends, audience behavior, and content performance metrics.</p>
       <ul>
-        <li>Interactive dashboard for ongoing monitoring</li>
-        <li>Identification of high-performing content themes</li>
-        <li>Posting recommendations based on engagement patterns</li>
+        <li>📈 Identified <strong>top 5 content themes</strong> driving <strong>60%+ engagement</strong></li>
+        <li>⏰ Recommended optimal posting schedule → <strong>40% increase in consistency</strong></li>
+        <li>📊 Created interactive <strong>Power BI dashboard</strong> for real-time monitoring</li>
       </ul>
-      <p><em>July 2025</em></p>
     </td>
   </tr>
 </table>
+</br>
 
----
-
-## GitHub Overview
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Suyoga28&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=7200" />
-    <img height="170" alt="Suyoga Gaikwad GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Suyoga28&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=7200" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Suyoga28&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=7200" />
-    <img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suyoga28&layout=compact&theme=default&hide_border=true&langs_count=8&cache_seconds=7200" />
-  </picture>
-</p>
+### 📈 GitHub Stats
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Suyoga28&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&cache_seconds=7200" />
-    <img alt="Suyoga Gaikwad GitHub contribution streak" src="https://streak-stats.demolab.com?user=Suyoga28&theme=default&hide_border=true&date_format=j%20M%5B%20Y%5D&cache_seconds=7200" />
-  </picture>
+  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Suyoga28&show_icons=true&theme=radical&hide_border=false&count_private=true&cache_seconds=60" />
+  <br>
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Suyoga28&theme=radical&date_format=M%20j%5B%2C%20Y%5D&cache_seconds=60" />
 </p>
 
----
 
-## Connect
 
-<p align="center">
-  <a href="https://github.com/Suyoga28">
-    <img src="https://img.shields.io/badge/GitHub-Suyoga28-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/suyogagaikwad">
-    <img src="https://img.shields.io/badge/LinkedIn-suyogagaikwad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://medium.com/@suyogasgaikwad">
-    <img src="https://img.shields.io/badge/Medium-suyogasgaikwad-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="https://leetcode.com/suyoga_gaikwad">
-    <img src="https://img.shields.io/badge/LeetCode-suyoga__gaikwad-FFA116?style=for-the-badge&logo=leetcode&logoColor=111111" alt="LeetCode" />
-  </a>
-</p>
+</a>
+  
+</a>
 
-<p align="center">
-  <em>Open to thoughtful conversations, collaborative projects, and opportunities in data and AI.</em>
-</p>
+</a>
 
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0F2027,50:203A43,100:2C5364" alt="Footer" />
-</p>
+</p>     i want you to oonly replace my top project cv bot with speech2spec. and keep rest as it is. you can refer previous format as well of cv bot to design the same for speech2spec
