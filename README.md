@@ -1,32 +1,15 @@
-this is my current repo - <!-- Banner -->
+<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fc466b,50:3f5efb,100:00c9ff&height=150&section=header&text=Hi%20👋,%20I'm%20Suyoga%20Gaikwad&fontColor=ffffff&fontSize=42&fontAlignY=46&descAlign=50&descSize=22&descAlignY=40" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:fc466b,50:3f5efb,100:00c9ff&amp;height=150&amp;section=header&amp;text=Ahoy%2C%20I%27m%20Suyoga%21&amp;fontColor=ffffff&amp;fontSize=42&amp;fontAlignY=46" alt="Ahoy, I'm Suyoga!" />
 </p>
+
 <!-- Visitor Badge -->
-<p align="center">
+<p align="right">
   <img src="https://komarev.com/ghpvc/?username=suyogagaikwad&color=brightgreen" alt="Profile Views" />
 </p>
 
-<h3 align="center"> What Drives Me :</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/%20Data%20Analysis-Exploration-4CAF50?style=for-the-badge&logo=pandas&logoColor=white&color=4CAF50&labelColor=2E7D32"/> &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/%20Artificial%20Intelligence-Building_Intelligence-2196F3?style=for-the-badge&logo=tensorflow&logoColor=white&color=2196F3&labelColor=1565C0"/> &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/⚙️%20Automation-Efficiency_First-FF9800?style=for-the-badge&logo=automation&logoColor=white&color=FF9800&labelColor=E65100"/> &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/%20Machine%20Learning-Predictive_Models-9C27B0?style=for-the-badge&logo=scikitlearn&logoColor=white&color=9C27B0&labelColor=6A1B9A"/>
-</p>
-
-
----
-
-<br/>
-
-<!-- Typing Intro -->
-<p>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F76D57&width=600&lines=M.Tech+Student+%40COEP_Tech_University;Building+with+Python+%7C+Power+BI+%7C+AI+%7C+ML;Turning+Ideas+into+Impactful+Projects!" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <sub><h2>💬 Let's build something amazing together! 💬<h2></sub>
+  <sub><h2>💬 Let's build something amazing together! <h2></sub>
 </p>  
 
 <p align="center">
@@ -49,6 +32,24 @@ this is my current repo - <!-- Banner -->
     <img src="https://img.shields.io/badge/_GitHub-Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
+
+<br>
+</br>
+<!-- Typing Intro -->
+<p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F76D57&width=600&lines=M.Tech+Student+%40COEP_Tech_University;Building+with+Python+%7C+Power+BI+%7C+AI+%7C+ML;Turning+Ideas+into+Impactful+Projects!" alt="Typing SVG" />
+</p>
+
+<h3 align="center"> What Drives Me :</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/%20Data%20Analysis-Exploration-4CAF50?style=for-the-badge&logo=pandas&logoColor=white&color=4CAF50&labelColor=2E7D32"/> &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/%20Artificial%20Intelligence-Building_Intelligence-2196F3?style=for-the-badge&logo=tensorflow&logoColor=white&color=2196F3&labelColor=1565C0"/> &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/⚙️%20Automation-Efficiency_First-FF9800?style=for-the-badge&logo=automation&logoColor=white&color=FF9800&labelColor=E65100"/> &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/%20Machine%20Learning-Predictive_Models-9C27B0?style=for-the-badge&logo=scikitlearn&logoColor=white&color=9C27B0&labelColor=6A1B9A"/>
+</p>
+
+
+<br/>
 
 <br>
 <h2 align="left">
@@ -102,38 +103,8 @@ this is my current repo - <!-- Banner -->
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white" />
 </p>
 
-
 ---
 
-</br>
-<p><h3>@Top Projects</h3></p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📄 CV Generating Bot</h3>
-      <p><em>Telegram Bot | Python | python-telegram-bot | fPDF</em>| <em>Feb 2025</em></p>
-      <p>Interactive Telegram bot that generates professional CVs via chat-based data collection. Produces clean, formatted PDF resumes instantly — edit anytime and regenerate.</p>
-      <ul>
-        <li>✅ <strong>95% form completion rate</strong> through guided chat prompts</li>
-        <li>⚡ <strong>Instant PDF generation</strong> (&lt; 3 seconds)</li>
-        <li>🔄 <strong>Edit & regenerate</strong> — no account required</li>
-        <li>🛠️ Built with <code>python-telegram-bot</code> & <code>fPDF</code></li>
-      </ul>
-      <p><strong>Future scope:</strong> Multiple templates, DOCX export, session saving</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 YouTube Channel Analysis – Pratiksha_BTech</h3>
-      <p><em>Data Analysis | Power BI | YouTube Analytics</em> | <em>Jul 2025</em></p>
-      <p>Conducted in-depth analysis of the YouTube channel <code>Pratiksha_BTech</code> to uncover growth trends, audience behavior, and content performance metrics.</p>
-      <ul>
-        <li>📈 Identified <strong>top 5 content themes</strong> driving <strong>60%+ engagement</strong></li>
-        <li>⏰ Recommended optimal posting schedule → <strong>40% increase in consistency</strong></li>
-        <li>📊 Created interactive <strong>Power BI dashboard</strong> for real-time monitoring</li>
-      </ul>
-    </td>
-  </tr>
-</table>
 </br>
 
 ### 📈 GitHub Stats
@@ -145,11 +116,15 @@ this is my current repo - <!-- Banner -->
 </p>
 
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=11&pause=1500&duration=2500&color=D3D3D3&center=true&vCenter=true&width=600&lines=404%3A+Boring+Profile+Not+Found;My+Superpower%3F+Making+Things+Worse+Before+They+Work;Ctrl+%2B+Z+is+my+best+friend" alt="Funny Typing SVG" />
+</p>
 
+</p>
 </a>
   
 </a>
 
 </a>
 
-</p>     i want you to oonly replace my top project cv bot with speech2spec. and keep rest as it is. you can refer previous format as well of cv bot to design the same for speech2spec
+</p>  
